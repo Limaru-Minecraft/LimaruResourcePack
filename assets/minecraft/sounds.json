@@ -9,6 +9,11 @@
 			"alarm/lab_alarm"
 		]
 	},
+	"bus.temp_t": {
+		"sounds": [
+			"bus/temp_t"
+		]
+	},
 	"bus.bus_31e.b12652": {
 		"sounds": [
 			"bus/bus_31e/b12652"
@@ -94,14 +99,14 @@
 			"bus/bus_31e/b42947"
 		]
 	},
-	"bus.bus_31e.b43062": {
-		"sounds": [
-			"bus/bus_31e/b43062"
-		]
-	},
 	"bus.bus_31e.b43045": {
 		"sounds": [
 			"bus/bus_31e/b43045"
+		]
+	},
+	"bus.bus_31e.b43062": {
+		"sounds": [
+			"bus/bus_31e/b43062"
 		]
 	},
 	"bus.bus_31e.b43246": {
