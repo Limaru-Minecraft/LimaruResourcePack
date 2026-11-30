@@ -3347,6 +3347,20 @@
                 }
             },
             {
+                "threshold": 46009,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/body_pink"
+                }
+            },
+            {
+                "threshold": 46010,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/door_e_pink"
+                }
+            },
+            {
                 "threshold": 6000,
                 "model": {
                     "type": "model",
