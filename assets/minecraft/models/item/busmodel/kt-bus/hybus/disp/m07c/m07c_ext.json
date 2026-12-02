@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"3": "block/black_concrete",
-		"4": "block/bus_autonomous/display_interior/m07c/ext/m07c",
+		"4": "block/bus_autonomous/display_interior/m07c/ext/31b",
 		"particle": "block/black_concrete"
 	},
 	"elements": [
