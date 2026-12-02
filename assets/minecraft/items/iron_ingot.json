@@ -3291,6 +3291,34 @@
                 }
             },
             {
+                "threshold": 46101,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/intercity/body"
+                }
+            },
+            {
+                "threshold": 46102,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/intercity/door"
+                }
+            },
+            {
+                "threshold": 46103,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/intercity/foot"
+                }
+            },
+	    {
+                "threshold": 46104,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/intercity/31e"
+                }
+            },
+            {
                 "threshold": 46001,
                 "model": {
                     "type": "model",
