@@ -2577,6 +2577,20 @@
                 }
             },
             {
+                "threshold": 2057,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/lipan/l1222/l_1222_body_snr"
+                }
+            },
+            {
+                "threshold": 2058,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/lipan/l1222/l_1222_body_hn"
+                }
+            },
+            {
                 "threshold": 3000,
                 "model": {
                     "type": "model",
