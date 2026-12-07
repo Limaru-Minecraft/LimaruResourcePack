@@ -3970,6 +3970,20 @@
                 }
             },
             {
+                "threshold": 7000,
+                "model": {
+                    "type": "model",
+                    "model": "item/bicyclemodel/city_bike_wheel"
+                }
+            },
+            {
+                "threshold": 7001,
+                "model": {
+                    "type": "model",
+                    "model": "item/bicyclemodel/city_bike_frame"
+                }
+            },
+            {
                 "threshold": 9401,
                 "model": {
                     "type": "model",
