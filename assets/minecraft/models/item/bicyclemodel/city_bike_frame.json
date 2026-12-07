@@ -334,6 +334,21 @@
 			}
 		},
 		{
+			"name": "seat",
+			"from": [7, 13.5, 25],
+			"to": [9, 14.5, 25.25],
+			"light_emission": 15,
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 13.5, 24]},
+			"faces": {
+				"north": {"uv": [2.5, 0.5, 4, 1], "texture": "#0"},
+				"east": {"uv": [4.5, 0, 5, 1], "texture": "#0"},
+				"south": {"uv": [2.5, 0, 4, 0.5], "texture": "#0"},
+				"west": {"uv": [4.5, 0, 5, 1], "texture": "#0"},
+				"up": {"uv": [2.5, 0.5, 4, 1], "texture": "#0"},
+				"down": {"uv": [2.5, 0.5, 4, 1], "texture": "#0"}
+			}
+		},
+		{
 			"from": [8.5, 7.11859, 17.36566],
 			"to": [9, 9.11859, 25.61566],
 			"rotation": {"angle": 0, "axis": "x", "origin": [8.625, 15.11859, 25.11566]},
@@ -772,6 +787,7 @@
 			"children": [21, 22, 23]
 		},
 		24,
+		25,
 		{
 			"name": "group",
 			"origin": [8, 8, 8],
@@ -784,35 +800,35 @@
 			"origin": [8, 8, 8],
 			"scope": 0,
 			"color": 0,
-			"children": [25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]
+			"children": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
 		},
 		{
 			"name": "pedal",
 			"origin": [8, 8, 8],
 			"scope": 0,
 			"color": 0,
-			"children": [36, 37]
+			"children": [37, 38]
 		},
 		{
 			"name": "pedal",
 			"origin": [8, 8, 8],
 			"scope": 0,
 			"color": 0,
-			"children": [38, 39]
+			"children": [39, 40]
 		},
 		{
 			"name": "handle",
 			"origin": [8, 8, 8],
 			"scope": 0,
 			"color": 0,
-			"children": [40, 41, 42, 43, 44, 45]
+			"children": [41, 42, 43, 44, 45, 46]
 		},
 		{
 			"name": "basket",
 			"origin": [8, 8, 8],
 			"scope": 0,
 			"color": 0,
-			"children": [46, 47, 48, 49, 50, 51, 52, 53, 54, 55]
+			"children": [47, 48, 49, 50, 51, 52, 53, 54, 55, 56]
 		}
 	]
 }
