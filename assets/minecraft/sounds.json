@@ -9,9 +9,769 @@
 			"alarm/lab_alarm"
 		]
 	},
-	"bus.temp_t": {
+	"boat.cen": {
 		"sounds": [
-			"bus/temp_t"
+			"boat/cen"
+		]
+	},
+	"boat.mtg": {
+		"sounds": [
+			"boat/mtg"
+		]
+	},
+	"boat.n1": {
+		"sounds": [
+			"boat/n1"
+		]
+	},
+	"boat.n11": {
+		"sounds": [
+			"boat/n11"
+		]
+	},
+	"boat.n2": {
+		"sounds": [
+			"boat/n2"
+		]
+	},
+	"boat.n4": {
+		"sounds": [
+			"boat/n4"
+		]
+	},
+	"boat.n7": {
+		"sounds": [
+			"boat/n7"
+		]
+	},
+	"boat.n8": {
+		"sounds": [
+			"boat/n8"
+		]
+	},
+	"boat.n9": {
+		"sounds": [
+			"boat/n9"
+		]
+	},
+	"boat.wrvep": {
+		"sounds": [
+			"boat/wrvep"
+		]
+	},
+	"bus.11763": {
+		"sounds": [
+			"bus/11763"
+		]
+	},
+	"bus.11764": {
+		"sounds": [
+			"bus/11764"
+		]
+	},
+	"bus.11955": {
+		"sounds": [
+			"bus/11955"
+		]
+	},
+	"bus.12055": {
+		"sounds": [
+			"bus/12055"
+		]
+	},
+	"bus.12357": {
+		"sounds": [
+			"bus/12357"
+		]
+	},
+	"bus.12652": {
+		"sounds": [
+			"bus/12652"
+		]
+	},
+	"bus.12844": {
+		"sounds": [
+			"bus/12844"
+		]
+	},
+	"bus.12944": {
+		"sounds": [
+			"bus/12944"
+		]
+	},
+	"bus.13044": {
+		"sounds": [
+			"bus/13044"
+		]
+	},
+	"bus.13046": {
+		"sounds": [
+			"bus/13046"
+		]
+	},
+	"bus.13048": {
+		"sounds": [
+			"bus/13048"
+		]
+	},
+	"bus.13148": {
+		"sounds": [
+			"bus/13148"
+		]
+	},
+	"bus.13163": {
+		"sounds": [
+			"bus/13163"
+		]
+	},
+	"bus.13445": {
+		"sounds": [
+			"bus/13445"
+		]
+	},
+	"bus.13459": {
+		"sounds": [
+			"bus/13459"
+		]
+	},
+	"bus.13462": {
+		"sounds": [
+			"bus/13462"
+		]
+	},
+	"bus.13545": {
+		"sounds": [
+			"bus/13545"
+		]
+	},
+	"bus.13852": {
+		"sounds": [
+			"bus/13852"
+		]
+	},
+	"bus.13854": {
+		"sounds": [
+			"bus/13854"
+		]
+	},
+	"bus.14266": {
+		"sounds": [
+			"bus/14266"
+		]
+	},
+	"bus.14565": {
+		"sounds": [
+			"bus/14565"
+		]
+	},
+	"bus.14768": {
+		"sounds": [
+			"bus/14768"
+		]
+	},
+	"bus.14974": {
+		"sounds": [
+			"bus/14974"
+		]
+	},
+	"bus.15076": {
+		"sounds": [
+			"bus/15076"
+		]
+	},
+	"bus.15079": {
+		"sounds": [
+			"bus/15079"
+		]
+	},
+	"bus.17264": {
+		"sounds": [
+			"bus/17264"
+		]
+	},
+	"bus.17384": {
+		"sounds": [
+			"bus/17384"
+		]
+	},
+	"bus.21763": {
+		"sounds": [
+			"bus/21763"
+		]
+	},
+	"bus.21764": {
+		"sounds": [
+			"bus/21764"
+		]
+	},
+	"bus.21955": {
+		"sounds": [
+			"bus/21955"
+		]
+	},
+	"bus.22055": {
+		"sounds": [
+			"bus/22055"
+		]
+	},
+	"bus.22357": {
+		"sounds": [
+			"bus/22357"
+		]
+	},
+	"bus.22652": {
+		"sounds": [
+			"bus/22652"
+		]
+	},
+	"bus.22744": {
+		"sounds": [
+			"bus/22744"
+		]
+	},
+	"bus.22850": {
+		"sounds": [
+			"bus/22850"
+		]
+	},
+	"bus.22947": {
+		"sounds": [
+			"bus/22947"
+		]
+	},
+	"bus.23044": {
+		"sounds": [
+			"bus/23044"
+		]
+	},
+	"bus.23046": {
+		"sounds": [
+			"bus/23046"
+		]
+	},
+	"bus.23048": {
+		"sounds": [
+			"bus/23048"
+		]
+	},
+	"bus.23148": {
+		"sounds": [
+			"bus/23148"
+		]
+	},
+	"bus.23245": {
+		"sounds": [
+			"bus/23245"
+		]
+	},
+	"bus.23263": {
+		"sounds": [
+			"bus/23263"
+		]
+	},
+	"bus.23346": {
+		"sounds": [
+			"bus/23346"
+		]
+	},
+	"bus.23459": {
+		"sounds": [
+			"bus/23459"
+		]
+	},
+	"bus.23462": {
+		"sounds": [
+			"bus/23462"
+		]
+	},
+	"bus.23463": {
+		"sounds": [
+			"bus/23463"
+		]
+	},
+	"bus.23545": {
+		"sounds": [
+			"bus/23545"
+		]
+	},
+	"bus.23852": {
+		"sounds": [
+			"bus/23852"
+		]
+	},
+	"bus.23854": {
+		"sounds": [
+			"bus/23854"
+		]
+	},
+	"bus.24262": {
+		"sounds": [
+			"bus/24262"
+		]
+	},
+	"bus.24266": {
+		"sounds": [
+			"bus/24266"
+		]
+	},
+	"bus.24565": {
+		"sounds": [
+			"bus/24565"
+		]
+	},
+	"bus.24566": {
+		"sounds": [
+			"bus/24566"
+		]
+	},
+	"bus.24870": {
+		"sounds": [
+			"bus/24870"
+		]
+	},
+	"bus.25076": {
+		"sounds": [
+			"bus/25076"
+		]
+	},
+	"bus.25461": {
+		"sounds": [
+			"bus/25461"
+		]
+	},
+	"bus.27262": {
+		"sounds": [
+			"bus/27262"
+		]
+	},
+	"bus.27264": {
+		"sounds": [
+			"bus/27264"
+		]
+	},
+	"bus.31663": {
+		"sounds": [
+			"bus/31663"
+		]
+	},
+	"bus.31760": {
+		"sounds": [
+			"bus/31760"
+		]
+	},
+	"bus.31860": {
+		"sounds": [
+			"bus/31860"
+		]
+	},
+	"bus.32554": {
+		"sounds": [
+			"bus/32554"
+		]
+	},
+	"bus.32654": {
+		"sounds": [
+			"bus/32654"
+		]
+	},
+	"bus.32658": {
+		"sounds": [
+			"bus/32658"
+		]
+	},
+	"bus.32944": {
+		"sounds": [
+			"bus/32944"
+		]
+	},
+	"bus.32945": {
+		"sounds": [
+			"bus/32945"
+		]
+	},
+	"bus.32947": {
+		"sounds": [
+			"bus/32947"
+		]
+	},
+	"bus.33044": {
+		"sounds": [
+			"bus/33044"
+		]
+	},
+	"bus.33045": {
+		"sounds": [
+			"bus/33045"
+		]
+	},
+	"bus.33062": {
+		"sounds": [
+			"bus/33062"
+		]
+	},
+	"bus.33144": {
+		"sounds": [
+			"bus/33144"
+		]
+	},
+	"bus.33244": {
+		"sounds": [
+			"bus/33244"
+		]
+	},
+	"bus.33246": {
+		"sounds": [
+			"bus/33246"
+		]
+	},
+	"bus.33264": {
+		"sounds": [
+			"bus/33264"
+		]
+	},
+	"bus.33344": {
+		"sounds": [
+			"bus/33344"
+		]
+	},
+	"bus.33346": {
+		"sounds": [
+			"bus/33346"
+		]
+	},
+	"bus.33446": {
+		"sounds": [
+			"bus/33446"
+		]
+	},
+	"bus.33464": {
+		"sounds": [
+			"bus/33464"
+		]
+	},
+	"bus.33544": {
+		"sounds": [
+			"bus/33544"
+		]
+	},
+	"bus.33664": {
+		"sounds": [
+			"bus/33664"
+		]
+	},
+	"bus.33744": {
+		"sounds": [
+			"bus/33744"
+		]
+	},
+	"bus.33844": {
+		"sounds": [
+			"bus/33844"
+		]
+	},
+	"bus.34044": {
+		"sounds": [
+			"bus/34044"
+		]
+	},
+	"bus.34345": {
+		"sounds": [
+			"bus/34345"
+		]
+	},
+	"bus.34364": {
+		"sounds": [
+			"bus/34364"
+		]
+	},
+	"bus.34667": {
+		"sounds": [
+			"bus/34667"
+		]
+	},
+	"bus.34761": {
+		"sounds": [
+			"bus/34761"
+		]
+	},
+	"bus.34861": {
+		"sounds": [
+			"bus/34861"
+		]
+	},
+	"bus.34874": {
+		"sounds": [
+			"bus/34874"
+		]
+	},
+	"bus.34975": {
+		"sounds": [
+			"bus/34975"
+		]
+	},
+	"bus.37266": {
+		"sounds": [
+			"bus/37266"
+		]
+	},
+	"bus.41760": {
+		"sounds": [
+			"bus/41760"
+		]
+	},
+	"bus.41860": {
+		"sounds": [
+			"bus/41860"
+		]
+	},
+	"bus.42154": {
+		"sounds": [
+			"bus/42154"
+		]
+	},
+	"bus.42354": {
+		"sounds": [
+			"bus/42354"
+		]
+	},
+	"bus.42654": {
+		"sounds": [
+			"bus/42654"
+		]
+	},
+	"bus.42658": {
+		"sounds": [
+			"bus/42658"
+		]
+	},
+	"bus.42944": {
+		"sounds": [
+			"bus/42944"
+		]
+	},
+	"bus.42945": {
+		"sounds": [
+			"bus/42945"
+		]
+	},
+	"bus.42947": {
+		"sounds": [
+			"bus/42947"
+		]
+	},
+	"bus.43045": {
+		"sounds": [
+			"bus/43045"
+		]
+	},
+	"bus.43062": {
+		"sounds": [
+			"bus/43062"
+		]
+	},
+	"bus.43144": {
+		"sounds": [
+			"bus/43144"
+		]
+	},
+	"bus.43244": {
+		"sounds": [
+			"bus/43244"
+		]
+	},
+	"bus.43246": {
+		"sounds": [
+			"bus/43246"
+		]
+	},
+	"bus.43264": {
+		"sounds": [
+			"bus/43264"
+		]
+	},
+	"bus.43344": {
+		"sounds": [
+			"bus/43344"
+		]
+	},
+	"bus.43446": {
+		"sounds": [
+			"bus/43446"
+		]
+	},
+	"bus.43449": {
+		"sounds": [
+			"bus/43449"
+		]
+	},
+	"bus.43464": {
+		"sounds": [
+			"bus/43464"
+		]
+	},
+	"bus.43544": {
+		"sounds": [
+			"bus/43544"
+		]
+	},
+	"bus.43556": {
+		"sounds": [
+			"bus/43556"
+		]
+	},
+	"bus.43664": {
+		"sounds": [
+			"bus/43664"
+		]
+	},
+	"bus.43844": {
+		"sounds": [
+			"bus/43844"
+		]
+	},
+	"bus.44044": {
+		"sounds": [
+			"bus/44044"
+		]
+	},
+	"bus.44345": {
+		"sounds": [
+			"bus/44345"
+		]
+	},
+	"bus.44364": {
+		"sounds": [
+			"bus/44364"
+		]
+	},
+	"bus.44661": {
+		"sounds": [
+			"bus/44661"
+		]
+	},
+	"bus.44765": {
+		"sounds": [
+			"bus/44765"
+		]
+	},
+	"bus.45075": {
+		"sounds": [
+			"bus/45075"
+		]
+	},
+	"bus.51958": {
+		"sounds": [
+			"bus/51958"
+		]
+	},
+	"bus.53649": {
+		"sounds": [
+			"bus/53649"
+		]
+	},
+	"bus.53750": {
+		"sounds": [
+			"bus/53750"
+		]
+	},
+	"bus.62850": {
+		"sounds": [
+			"bus/62850"
+		]
+	},
+	"bus.72554": {
+		"sounds": [
+			"bus/72554"
+		]
+	},
+	"bus.75079": {
+		"sounds": [
+			"bus/75079"
+		]
+	},
+	"bus.81958": {
+		"sounds": [
+			"bus/81958"
+		]
+	},
+	"bus.83649": {
+		"sounds": [
+			"bus/83649"
+		]
+	},
+	"bus.83750": {
+		"sounds": [
+			"bus/83750"
+		]
+	},
+	"bus.84873": {
+		"sounds": [
+			"bus/84873"
+		]
+	},
+	"bus.91663": {
+		"sounds": [
+			"bus/91663"
+		]
+	},
+	"bus.92355": {
+		"sounds": [
+			"bus/92355"
+		]
+	},
+	"bus.92744": {
+		"sounds": [
+			"bus/92744"
+		]
+	},
+	"bus.93165": {
+		"sounds": [
+			"bus/93165"
+		]
+	},
+	"bus.93248": {
+		"sounds": [
+			"bus/93248"
+		]
+	},
+	"bus.93346": {
+		"sounds": [
+			"bus/93346"
+		]
+	},
+	"bus.94269": {
+		"sounds": [
+			"bus/94269"
+		]
+	},
+	"bus.94344": {
+		"sounds": [
+			"bus/94344"
+		]
+	},
+	"bus.94651": {
+		"sounds": [
+			"bus/94651"
+		]
+	},
+	"bus.94661": {
+		"sounds": [
+			"bus/94661"
+		]
+	},
+	"bus.95381": {
+		"sounds": [
+			"bus/95381"
+		]
+	},
+	"bus.96990": {
+		"sounds": [
+			"bus/96990"
+		]
+	},
+	"bus.97266": {
+		"sounds": [
+			"bus/97266"
 		]
 	},
 	"bus.bus_31e.b12652": {
@@ -182,6 +942,141 @@
 	"bus.bus_94e.entering_expressway": {
 		"sounds": [
 			"bus/bus_94e/entering_expressway"
+		]
+	},
+	"bus.ktb.expy": {
+		"sounds": [
+			"bus/ktb/expy"
+		]
+	},
+	"bus.ktb.mts": {
+		"sounds": [
+			"bus/ktb/mts"
+		]
+	},
+	"bus.ktb.tktb": {
+		"sounds": [
+			"bus/ktb/tktb"
+		]
+	},
+	"bus.ktb.wktb": {
+		"sounds": [
+			"bus/ktb/wktb"
+		]
+	},
+	"bus.nav.conti_straight": {
+		"sounds": [
+			"bus/nav/conti_straight"
+		]
+	},
+	"bus.nav.end_nav": {
+		"sounds": [
+			"bus/nav/end_nav"
+		]
+	},
+	"bus.nav.exit_left": {
+		"sounds": [
+			"bus/nav/exit_left"
+		]
+	},
+	"bus.nav.exit_right": {
+		"sounds": [
+			"bus/nav/exit_right"
+		]
+	},
+	"bus.nav.fifth": {
+		"sounds": [
+			"bus/nav/fifth"
+		]
+	},
+	"bus.nav.first": {
+		"sounds": [
+			"bus/nav/first"
+		]
+	},
+	"bus.nav.fourth": {
+		"sounds": [
+			"bus/nav/fourth"
+		]
+	},
+	"bus.nav.i1km": {
+		"sounds": [
+			"bus/nav/i1km"
+		]
+	},
+	"bus.nav.i200m": {
+		"sounds": [
+			"bus/nav/i200m"
+		]
+	},
+	"bus.nav.i400m": {
+		"sounds": [
+			"bus/nav/i400m"
+		]
+	},
+	"bus.nav.keep_left": {
+		"sounds": [
+			"bus/nav/keep_left"
+		]
+	},
+	"bus.nav.keep_right": {
+		"sounds": [
+			"bus/nav/keep_right"
+		]
+	},
+	"bus.nav.roundabt": {
+		"sounds": [
+			"bus/nav/roundabt"
+		]
+	},
+	"bus.nav.second": {
+		"sounds": [
+			"bus/nav/second"
+		]
+	},
+	"bus.nav.seventh": {
+		"sounds": [
+			"bus/nav/seventh"
+		]
+	},
+	"bus.nav.sixth": {
+		"sounds": [
+			"bus/nav/sixth"
+		]
+	},
+	"bus.nav.start_nav": {
+		"sounds": [
+			"bus/nav/start_nav"
+		]
+	},
+	"bus.nav.temp_t": {
+		"sounds": [
+			"bus/nav/temp_t"
+		]
+	},
+	"bus.nav.then": {
+		"sounds": [
+			"bus/nav/then"
+		]
+	},
+	"bus.nav.third": {
+		"sounds": [
+			"bus/nav/third"
+		]
+	},
+	"bus.nav.turn_left": {
+		"sounds": [
+			"bus/nav/turn_left"
+		]
+	},
+	"bus.nav.turn_right": {
+		"sounds": [
+			"bus/nav/turn_right"
+		]
+	},
+	"bus.nav.u_turn": {
+		"sounds": [
+			"bus/nav/u_turn"
 		]
 	},
 	"cablecar.arr_mountain": {
