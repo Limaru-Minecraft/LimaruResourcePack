@@ -2619,6 +2619,13 @@
                 }
             },
             {
+                "threshold": 2063,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/lipan/l500/l_550_articulation"
+                }
+            },
+            {
                 "threshold": 3000,
                 "model": {
                     "type": "model",

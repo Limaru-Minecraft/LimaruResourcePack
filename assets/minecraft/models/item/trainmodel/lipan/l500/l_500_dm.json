@@ -1,6 +1,6 @@
 {
 	"format_version": "1.21.11",
-	"credit": "Made by panpancake with Blockbench",
+	"credit": "Made with Blockbench",
 	"textures": {
 		"1": "block/lipan/lili/lili_bellows_light",
 		"2": "block/lipan/lili/lili_white_plastic",
@@ -3036,7 +3036,7 @@
 		},
 		{
 			"from": [7.875, 5.875, 13.875],
-			"to": [8.125, 8, 14.125],
+			"to": [8.125, 8.125, 14.125],
 			"rotation": {"angle": 0, "axis": "y", "origin": [6.75, -2, 12.5]},
 			"faces": {
 				"north": {"uv": [0, 0, 0.2, 1.7], "texture": "#8"},
@@ -3088,7 +3088,7 @@
 		},
 		{
 			"from": [7.875, 5.875, 1.875],
-			"to": [8.125, 8, 2.125],
+			"to": [8.125, 8.125, 2.125],
 			"rotation": {"angle": 0, "axis": "y", "origin": [6.75, -2, 0.5]},
 			"faces": {
 				"north": {"uv": [0, 0, 0.2, 1.7], "texture": "#8"},
@@ -4248,28 +4248,33 @@
 		{
 			"name": "DM",
 			"origin": [8, 8, 8],
+			"scope": 0,
 			"color": 0,
 			"children": [
 				{
 					"name": "GangwayB",
 					"origin": [8, 8, 8],
+					"scope": 0,
 					"color": 0,
 					"children": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
 				},
 				{
 					"name": "GangwayF",
 					"origin": [8, 8, 8],
+					"scope": 0,
 					"color": 0,
 					"children": [22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
 				},
 				{
 					"name": "Body",
 					"origin": [-6.6, -1.7, 11],
+					"scope": 0,
 					"color": 0,
 					"children": [
 						{
 							"name": "Walls",
 							"origin": [-6.6, -1.7, 11],
+							"scope": 0,
 							"color": 0,
 							"children": [
 								41,
@@ -4287,54 +4292,63 @@
 								{
 									"name": "Front",
 									"origin": [2.2, 2.4, 7.7],
+									"scope": 0,
 									"color": 0,
 									"children": [53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82]
 								},
 								{
 									"name": "PanelL",
 									"origin": [2.5, -1.7, 17.4],
+									"scope": 0,
 									"color": 0,
 									"children": [83, 84]
 								},
 								{
 									"name": "PanelR",
 									"origin": [2.5, -1.7, 17.4],
+									"scope": 0,
 									"color": 0,
 									"children": [85, 86]
 								},
 								{
 									"name": "PanelR",
 									"origin": [2.5, -1.7, 17.4],
+									"scope": 0,
 									"color": 0,
 									"children": [87, 88]
 								},
 								{
 									"name": "PanelL",
 									"origin": [2.5, -1.7, 17.4],
+									"scope": 0,
 									"color": 0,
 									"children": [89, 90]
 								},
 								{
 									"name": "PanelML",
 									"origin": [2.5, -1.7, 17.4],
+									"scope": 0,
 									"color": 0,
 									"children": [91, 92, 93, 94]
 								},
 								{
 									"name": "PanelEL",
 									"origin": [2.5, -1.7, 17.4],
+									"scope": 0,
 									"color": 0,
 									"children": [95, 96, 97, 98]
 								},
 								{
 									"name": "PanelMR",
 									"origin": [2.5, -1.7, 17.4],
+									"scope": 0,
 									"color": 0,
 									"children": [99, 100, 101, 102]
 								},
 								{
 									"name": "PanelER",
 									"origin": [2.5, -1.7, 17.4],
+									"scope": 0,
 									"color": 0,
 									"children": [103, 104, 105, 106]
 								}
@@ -4343,12 +4357,14 @@
 						{
 							"name": "Roof",
 							"origin": [-6.6, -1.7, 11],
+							"scope": 0,
 							"color": 0,
 							"children": [
 								107,
 								{
 									"name": "RoofF",
 									"origin": [-4.8, -1, 23],
+									"scope": 0,
 									"color": 0,
 									"children": [108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
 								},
@@ -4364,6 +4380,7 @@
 								{
 									"name": "Gutter",
 									"origin": [-6.6, -1.7, 11],
+									"scope": 0,
 									"color": 0,
 									"children": [130, 131, 132, 133]
 								}
@@ -4372,70 +4389,82 @@
 						{
 							"name": "Windows",
 							"origin": [-6.6, -1.7, 11],
+							"scope": 0,
 							"color": 0,
 							"children": [
 								{
 									"name": "Window",
 									"origin": [2.5, -5.1, 14.2],
+									"scope": 0,
 									"color": 0,
 									"children": [134, 135]
 								},
 								{
 									"name": "Window",
 									"origin": [2.5, -5.1, 14.2],
+									"scope": 0,
 									"color": 0,
 									"children": [136, 137, 138, 139]
 								},
 								{
 									"name": "Window",
 									"origin": [2.5, -5.1, 14.2],
+									"scope": 0,
 									"color": 0,
 									"children": [140, 141]
 								},
 								{
 									"name": "Window",
 									"origin": [2.5, -5.1, 14.2],
+									"scope": 0,
 									"color": 0,
 									"children": [142, 143, 144, 145]
 								},
 								{
 									"name": "Window",
 									"origin": [2.5, -8.8, 17.3],
+									"scope": 0,
 									"color": 0,
 									"children": [146]
 								},
 								{
 									"name": "Window",
 									"origin": [2.5, -8.8, 17.3],
+									"scope": 0,
 									"color": 0,
 									"children": [147]
 								},
 								{
 									"name": "Window",
 									"origin": [2.5, -8.8, 17.3],
+									"scope": 0,
 									"color": 0,
 									"children": [148]
 								},
 								{
 									"name": "Window",
 									"origin": [2.5, -8.8, 17.3],
+									"scope": 0,
 									"color": 0,
 									"children": [149]
 								},
 								{
 									"name": "FrontWindows",
 									"origin": [2.2, 2.4, 7.7],
+									"scope": 0,
 									"color": 0,
 									"children": [
 										{
 											"name": "WindowsR",
 											"origin": [2.2, 2.4, 7.7],
+											"scope": 0,
 											"color": 0,
 											"children": [150, 151]
 										},
 										{
 											"name": "WindowL",
 											"origin": [2.2, 2.4, 7.7],
+											"scope": 0,
 											"color": 0,
 											"children": [152, 153]
 										}
@@ -4446,29 +4475,34 @@
 						{
 							"name": "Attachements",
 							"origin": [-6.6, -1.7, 11],
+							"scope": 0,
 							"color": 0,
 							"children": [
 								{
 									"name": "Pantograph",
 									"origin": [-6.6, -1.7, 11],
+									"scope": 0,
 									"color": 0,
 									"children": [154, 155, 156, 157, 158, 159, 160, 161, 162]
 								},
 								{
 									"name": "HeadlightWindow",
 									"origin": [-6.6, -1.7, 11],
+									"scope": 0,
 									"color": 0,
 									"children": [163, 164, 165]
 								},
 								{
 									"name": "AntiClimbers",
 									"origin": [-1.6, -3.6, 6.7],
+									"scope": 0,
 									"color": 0,
 									"children": [166, 167, 168, 169, 170, 171, 172, 173]
 								},
 								{
 									"name": "CouplingFrame",
 									"origin": [-6, -5.625, 7.875],
+									"scope": 0,
 									"color": 0,
 									"children": [
 										174,
@@ -4477,24 +4511,28 @@
 										{
 											"name": "AirPipe",
 											"origin": [2.2, 2.4, 7.7],
+											"scope": 0,
 											"color": 0,
 											"children": [177, 178, 179]
 										},
 										{
 											"name": "AirPipe",
 											"origin": [2.2, 2.4, 7.7],
+											"scope": 0,
 											"color": 0,
 											"children": [180, 181, 182]
 										},
 										{
 											"name": "AirPipe",
 											"origin": [2.2, 2.4, 7.7],
+											"scope": 0,
 											"color": 0,
 											"children": [183, 184, 185]
 										},
 										{
 											"name": "AirPipe",
 											"origin": [2.2, 2.4, 7.7],
+											"scope": 0,
 											"color": 0,
 											"children": [186, 187, 188]
 										}
@@ -4503,18 +4541,21 @@
 								{
 									"name": "Wiper",
 									"origin": [2.2, 2.4, 7.7],
+									"scope": 0,
 									"color": 0,
 									"children": [189, 190, 191]
 								},
 								{
 									"name": "Wiper",
 									"origin": [2.2, 2.4, 7.7],
+									"scope": 0,
 									"color": 0,
 									"children": [192, 193, 194]
 								},
 								{
 									"name": "Whistle",
 									"origin": [-6.6, -1.7, 11],
+									"scope": 0,
 									"color": 0,
 									"children": [195, 196, 197, 198]
 								}
@@ -4525,40 +4566,47 @@
 				{
 					"name": "Interior",
 					"origin": [8, 8, 8],
+					"scope": 0,
 					"color": 0,
 					"children": [
 						{
 							"name": "CabInterior",
 							"origin": [8, 8, 8],
+							"scope": 0,
 							"color": 0,
 							"children": [
 								{
 									"name": "Screens",
 									"origin": [11.5, 2.75, -5.375],
+									"scope": 0,
 									"color": 0,
 									"children": [199, 200, 201, 202]
 								},
 								{
 									"name": "DriverDesk",
 									"origin": [3, 0, -3],
+									"scope": 0,
 									"color": 0,
 									"children": [203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220]
 								},
 								{
 									"name": "Seat",
 									"origin": [8, 8, 8],
+									"scope": 0,
 									"color": 0,
 									"children": [221, 222, 223]
 								},
 								{
 									"name": "Seat",
 									"origin": [8, 8, 8],
+									"scope": 0,
 									"color": 0,
 									"children": [224, 225, 226]
 								},
 								{
 									"name": "SeatSupport",
 									"origin": [8, 8, 8],
+									"scope": 0,
 									"color": 0,
 									"children": [227, 228, 229, 230]
 								}
@@ -4567,17 +4615,20 @@
 						{
 							"name": "Compartment",
 							"origin": [8, 8, 8],
+							"scope": 0,
 							"color": 0,
 							"children": [
 								{
 									"name": "Stanchon",
 									"origin": [6.5, 0, 13.2],
+									"scope": 0,
 									"color": 0,
 									"children": [231, 232, 233, 234]
 								},
 								{
 									"name": "Stanchon",
 									"origin": [6.5, 0, 13.2],
+									"scope": 0,
 									"color": 0,
 									"children": [
 										235,
@@ -4588,12 +4639,14 @@
 										{
 											"name": "StanchonR",
 											"origin": [6.5, 0, 13.2],
+											"scope": 0,
 											"color": 0,
 											"children": [240, 241, 242]
 										},
 										{
 											"name": "StanchonL",
 											"origin": [6.5, 0, 13.2],
+											"scope": 0,
 											"color": 0,
 											"children": [243, 244, 245]
 										}
@@ -4602,17 +4655,20 @@
 								{
 									"name": "FlipSeatsL",
 									"origin": [2.3, 1, 19.7],
+									"scope": 0,
 									"color": 0,
 									"children": [
 										{
 											"name": "FlipSeatL",
 											"origin": [2.3, 1, 19.7],
+											"scope": 0,
 											"color": 0,
 											"children": [246, 247]
 										},
 										{
 											"name": "FlipSeatL",
 											"origin": [2.3, 1, 19.7],
+											"scope": 0,
 											"color": 0,
 											"children": [248, 249]
 										}
@@ -4621,17 +4677,20 @@
 								{
 									"name": "FlipSeatsR",
 									"origin": [2.3, 1, 19.7],
+									"scope": 0,
 									"color": 0,
 									"children": [
 										{
 											"name": "FlipSeatR",
 											"origin": [2.3, 1, 19.7],
+											"scope": 0,
 											"color": 0,
 											"children": [250, 251]
 										},
 										{
 											"name": "FlipSeatR",
 											"origin": [2.3, 1, 19.7],
+											"scope": 0,
 											"color": 0,
 											"children": [252, 253]
 										}
@@ -4640,40 +4699,47 @@
 								{
 									"name": "Lights",
 									"origin": [8, 8, 8],
+									"scope": 0,
 									"color": 0,
 									"children": [254, 255]
 								},
 								{
 									"name": "SeatBases",
 									"origin": [8, 8, 8],
+									"scope": 0,
 									"color": 0,
 									"children": [256, 257, 258, 259, 260, 261, 262, 263]
 								},
 								{
 									"name": "SeatSets",
 									"origin": [8, 8, 8],
+									"scope": 0,
 									"color": 0,
 									"children": [
 										{
 											"name": "Seats",
 											"origin": [8, 8, 8],
+											"scope": 0,
 											"color": 0,
 											"children": [
 												{
 													"name": "SeatR",
 													"origin": [2.3, 1, 19.7],
+													"scope": 0,
 													"color": 0,
 													"children": [264, 265]
 												},
 												{
 													"name": "SeatF",
 													"origin": [8, 8, 8],
+													"scope": 0,
 													"color": 0,
 													"children": [266, 267]
 												},
 												{
 													"name": "SeatF",
 													"origin": [8, 8, 8],
+													"scope": 0,
 													"color": 0,
 													"children": [268, 269]
 												}
@@ -4682,23 +4748,27 @@
 										{
 											"name": "Seats",
 											"origin": [8, 8, 8],
+											"scope": 0,
 											"color": 0,
 											"children": [
 												{
 													"name": "SeatF",
 													"origin": [8, 8, 8],
+													"scope": 0,
 													"color": 0,
 													"children": [270, 271]
 												},
 												{
 													"name": "SeatL",
 													"origin": [2.3, 1, 19.7],
+													"scope": 0,
 													"color": 0,
 													"children": [272, 273]
 												},
 												{
 													"name": "SeatF",
 													"origin": [8, 8, 8],
+													"scope": 0,
 													"color": 0,
 													"children": [274, 275]
 												}
@@ -4707,23 +4777,27 @@
 										{
 											"name": "Seats",
 											"origin": [8, 8, 8],
+											"scope": 0,
 											"color": 0,
 											"children": [
 												{
 													"name": "SeatR",
 													"origin": [8, 8, 8],
+													"scope": 0,
 													"color": 0,
 													"children": [276, 277]
 												},
 												{
 													"name": "SeatR",
 													"origin": [2.3, 1, 19.7],
+													"scope": 0,
 													"color": 0,
 													"children": [278, 279]
 												},
 												{
 													"name": "SeatR",
 													"origin": [8, 8, 8],
+													"scope": 0,
 													"color": 0,
 													"children": [280, 281]
 												}
@@ -4732,23 +4806,27 @@
 										{
 											"name": "Seats",
 											"origin": [2.3, 1, 19.7],
+											"scope": 0,
 											"color": 0,
 											"children": [
 												{
 													"name": "SeatL",
 													"origin": [2.3, 1, 19.7],
+													"scope": 0,
 													"color": 0,
 													"children": [282, 283]
 												},
 												{
 													"name": "SeatR",
 													"origin": [8, 8, 8],
+													"scope": 0,
 													"color": 0,
 													"children": [284, 285]
 												},
 												{
 													"name": "SeatR",
 													"origin": [8, 8, 8],
+													"scope": 0,
 													"color": 0,
 													"children": [286, 287]
 												}
@@ -4763,6 +4841,7 @@
 				{
 					"name": "Frame",
 					"origin": [8, 8, 8],
+					"scope": 0,
 					"color": 0,
 					"children": [
 						288,
@@ -4772,29 +4851,34 @@
 						{
 							"name": "Underframe",
 							"origin": [8, 8, 8],
+							"scope": 0,
 							"color": 0,
 							"children": [
 								{
 									"name": "Pilot",
 									"origin": [2.125, -2.125, -4.6875],
+									"scope": 0,
 									"color": 0,
 									"children": [292, 293, 294]
 								},
 								{
 									"name": "PivotPins",
 									"origin": [11.375, -2.375, -9.3125],
+									"scope": 0,
 									"color": 0,
 									"children": [295, 296]
 								},
 								{
 									"name": "DriveTrain",
 									"origin": [8, -2.875, 3.125],
+									"scope": 0,
 									"color": 0,
 									"children": [297, 298, 299, 300]
 								},
 								{
 									"name": "DamperAnchors",
 									"origin": [16.5, -2.375, -5.0625],
+									"scope": 0,
 									"color": 0,
 									"children": [301, 302, 303, 304]
 								}
@@ -4803,6 +4887,7 @@
 						{
 							"name": "EquipmentBox",
 							"origin": [8, 8, 8],
+							"scope": 0,
 							"color": 0,
 							"children": [305, 306, 307]
 						}
@@ -4811,34 +4896,40 @@
 				{
 					"name": "Doors",
 					"origin": [5.9, -0.4, 34.8],
+					"scope": 0,
 					"color": 0,
 					"children": [
 						{
 							"name": "DoorCS",
 							"origin": [2.5, -1.7, 10.5],
+							"scope": 0,
 							"color": 0,
 							"children": [308, 309, 310, 311, 312]
 						},
 						{
 							"name": "DoorCS",
 							"origin": [2.5, -1.7, 10.5],
+							"scope": 0,
 							"color": 0,
 							"children": [313, 314, 315, 316, 317]
 						},
 						{
 							"name": "Windows",
 							"origin": [5.9, -0.4, 34.8],
+							"scope": 0,
 							"color": 0,
 							"children": [
 								{
 									"name": "Window",
 									"origin": [2.5, -2.4, 10.2],
+									"scope": 0,
 									"color": 0,
 									"children": [318]
 								},
 								{
 									"name": "Window",
 									"origin": [2.5, -2.4, 10.2],
+									"scope": 0,
 									"color": 0,
 									"children": [319]
 								}
@@ -4849,12 +4940,14 @@
 				{
 					"name": "Posters",
 					"origin": [8, 8, 8],
+					"scope": 0,
 					"color": 0,
 					"children": [320, 321]
 				},
 				{
 					"name": "Signs",
 					"origin": [8, 8, 8],
+					"scope": 0,
 					"color": 0,
 					"children": [322, 323]
 				}
