@@ -2591,6 +2591,34 @@
                 }
             },
             {
+                "threshold": 2059,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/lipan/l500/l_550_dm"
+                }
+            },
+            {
+                "threshold": 2060,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/lipan/l500/l_550_compartment_door_l"
+                }
+            },
+            {
+                "threshold": 2061,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/lipan/l500/l_550_compartment_door_r"
+                }
+            },
+            {
+                "threshold": 2062,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/lipan/l500/l_550_gapfillers"
+                }
+            },
+            {
                 "threshold": 3000,
                 "model": {
                     "type": "model",
