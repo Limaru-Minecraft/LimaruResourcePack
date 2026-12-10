@@ -784,174 +784,9 @@
 			"bus/97266"
 		]
 	},
-	"bus.bus_31e.b12652": {
+	"bus.ding": {
 		"sounds": [
-			"bus/bus_31e/b12652"
-		]
-	},
-	"bus.bus_31e.b13046": {
-		"sounds": [
-			"bus/bus_31e/b13046"
-		]
-	},
-	"bus.bus_31e.b22652": {
-		"sounds": [
-			"bus/bus_31e/b22652"
-		]
-	},
-	"bus.bus_31e.b22850": {
-		"sounds": [
-			"bus/bus_31e/b22850"
-		]
-	},
-	"bus.bus_31e.b22947": {
-		"sounds": [
-			"bus/bus_31e/b22947"
-		]
-	},
-	"bus.bus_31e.b23046": {
-		"sounds": [
-			"bus/bus_31e/b23046"
-		]
-	},
-	"bus.bus_31e.b24262": {
-		"sounds": [
-			"bus/bus_31e/b24262"
-		]
-	},
-	"bus.bus_31e.b32658": {
-		"sounds": [
-			"bus/bus_31e/b32658"
-		]
-	},
-	"bus.bus_31e.b32945": {
-		"sounds": [
-			"bus/bus_31e/b32945"
-		]
-	},
-	"bus.bus_31e.b33045": {
-		"sounds": [
-			"bus/bus_31e/b33045"
-		]
-	},
-	"bus.bus_31e.b33062": {
-		"sounds": [
-			"bus/bus_31e/b33062"
-		]
-	},
-	"bus.bus_31e.b33246": {
-		"sounds": [
-			"bus/bus_31e/b33246"
-		]
-	},
-	"bus.bus_31e.b33264": {
-		"sounds": [
-			"bus/bus_31e/b33264"
-		]
-	},
-	"bus.bus_31e.b34364": {
-		"sounds": [
-			"bus/bus_31e/b34364"
-		]
-	},
-	"bus.bus_31e.b42658": {
-		"sounds": [
-			"bus/bus_31e/b42658"
-		]
-	},
-	"bus.bus_31e.b42945": {
-		"sounds": [
-			"bus/bus_31e/b42945"
-		]
-	},
-	"bus.bus_31e.b42947": {
-		"sounds": [
-			"bus/bus_31e/b42947"
-		]
-	},
-	"bus.bus_31e.b43045": {
-		"sounds": [
-			"bus/bus_31e/b43045"
-		]
-	},
-	"bus.bus_31e.b43062": {
-		"sounds": [
-			"bus/bus_31e/b43062"
-		]
-	},
-	"bus.bus_31e.b43246": {
-		"sounds": [
-			"bus/bus_31e/b43246"
-		]
-	},
-	"bus.bus_31e.b43264": {
-		"sounds": [
-			"bus/bus_31e/b43264"
-		]
-	},
-	"bus.bus_31e.b43346": {
-		"sounds": [
-			"bus/bus_31e/b43346"
-		]
-	},
-	"bus.bus_31e.b62850": {
-		"sounds": [
-			"bus/bus_31e/b62850"
-		]
-	},
-	"bus.bus_31e.b92355": {
-		"sounds": [
-			"bus/bus_31e/b92355"
-		]
-	},
-	"bus.bus_31e.b93346": {
-		"sounds": [
-			"bus/bus_31e/b93346"
-		]
-	},
-	"bus.bus_31e.b94661": {
-		"sounds": [
-			"bus/bus_31e/b94661"
-		]
-	},
-	"bus.bus_94e.b17264": {
-		"sounds": [
-			"bus/bus_94e/b17264"
-		]
-	},
-	"bus.bus_94e.b25461": {
-		"sounds": [
-			"bus/bus_94e/b25461"
-		]
-	},
-	"bus.bus_94e.b27262": {
-		"sounds": [
-			"bus/bus_94e/b27262"
-		]
-	},
-	"bus.bus_94e.b27264": {
-		"sounds": [
-			"bus/bus_94e/b27264"
-		]
-	},
-	"bus.bus_94e.b34861": {
-		"sounds": [
-			"bus/bus_94e/b34861"
-		]
-	},
-	"bus.bus_94e.b37266": {
-		"sounds": [
-			"bus/bus_94e/b37266"
-		]
-	},
-	"bus.bus_94e.b94651": {
-		"sounds": [
-			"bus/bus_94e/b94651"
-		]
-	},
-	"bus.bus_94e.entering_expressway": {
-		"sounds": [
-			"bus/bus_94e/entering_expressway"
+			"bus/ding"
 		]
 	},
 	"bus.ktb.expy": {
@@ -1087,6 +922,731 @@
 	"bus.nav.u_turn": {
 		"sounds": [
 			"bus/nav/u_turn"
+		]
+	},
+	"bus.originals.11763": {
+		"sounds": [
+			"bus/originals/11763"
+		]
+	},
+	"bus.originals.11764": {
+		"sounds": [
+			"bus/originals/11764"
+		]
+	},
+	"bus.originals.11955": {
+		"sounds": [
+			"bus/originals/11955"
+		]
+	},
+	"bus.originals.12055": {
+		"sounds": [
+			"bus/originals/12055"
+		]
+	},
+	"bus.originals.12357": {
+		"sounds": [
+			"bus/originals/12357"
+		]
+	},
+	"bus.originals.12652": {
+		"sounds": [
+			"bus/originals/12652"
+		]
+	},
+	"bus.originals.12844": {
+		"sounds": [
+			"bus/originals/12844"
+		]
+	},
+	"bus.originals.12944": {
+		"sounds": [
+			"bus/originals/12944"
+		]
+	},
+	"bus.originals.13044": {
+		"sounds": [
+			"bus/originals/13044"
+		]
+	},
+	"bus.originals.13046": {
+		"sounds": [
+			"bus/originals/13046"
+		]
+	},
+	"bus.originals.13048": {
+		"sounds": [
+			"bus/originals/13048"
+		]
+	},
+	"bus.originals.13148": {
+		"sounds": [
+			"bus/originals/13148"
+		]
+	},
+	"bus.originals.13163": {
+		"sounds": [
+			"bus/originals/13163"
+		]
+	},
+	"bus.originals.13445": {
+		"sounds": [
+			"bus/originals/13445"
+		]
+	},
+	"bus.originals.13459": {
+		"sounds": [
+			"bus/originals/13459"
+		]
+	},
+	"bus.originals.13462": {
+		"sounds": [
+			"bus/originals/13462"
+		]
+	},
+	"bus.originals.13545": {
+		"sounds": [
+			"bus/originals/13545"
+		]
+	},
+	"bus.originals.13852": {
+		"sounds": [
+			"bus/originals/13852"
+		]
+	},
+	"bus.originals.13854": {
+		"sounds": [
+			"bus/originals/13854"
+		]
+	},
+	"bus.originals.14266": {
+		"sounds": [
+			"bus/originals/14266"
+		]
+	},
+	"bus.originals.14565": {
+		"sounds": [
+			"bus/originals/14565"
+		]
+	},
+	"bus.originals.14768": {
+		"sounds": [
+			"bus/originals/14768"
+		]
+	},
+	"bus.originals.14974": {
+		"sounds": [
+			"bus/originals/14974"
+		]
+	},
+	"bus.originals.15076": {
+		"sounds": [
+			"bus/originals/15076"
+		]
+	},
+	"bus.originals.15079": {
+		"sounds": [
+			"bus/originals/15079"
+		]
+	},
+	"bus.originals.17264": {
+		"sounds": [
+			"bus/originals/17264"
+		]
+	},
+	"bus.originals.17384": {
+		"sounds": [
+			"bus/originals/17384"
+		]
+	},
+	"bus.originals.21763": {
+		"sounds": [
+			"bus/originals/21763"
+		]
+	},
+	"bus.originals.21764": {
+		"sounds": [
+			"bus/originals/21764"
+		]
+	},
+	"bus.originals.21955": {
+		"sounds": [
+			"bus/originals/21955"
+		]
+	},
+	"bus.originals.22055": {
+		"sounds": [
+			"bus/originals/22055"
+		]
+	},
+	"bus.originals.22357": {
+		"sounds": [
+			"bus/originals/22357"
+		]
+	},
+	"bus.originals.22652": {
+		"sounds": [
+			"bus/originals/22652"
+		]
+	},
+	"bus.originals.22744": {
+		"sounds": [
+			"bus/originals/22744"
+		]
+	},
+	"bus.originals.22850": {
+		"sounds": [
+			"bus/originals/22850"
+		]
+	},
+	"bus.originals.22947": {
+		"sounds": [
+			"bus/originals/22947"
+		]
+	},
+	"bus.originals.23044": {
+		"sounds": [
+			"bus/originals/23044"
+		]
+	},
+	"bus.originals.23046": {
+		"sounds": [
+			"bus/originals/23046"
+		]
+	},
+	"bus.originals.23048": {
+		"sounds": [
+			"bus/originals/23048"
+		]
+	},
+	"bus.originals.23148": {
+		"sounds": [
+			"bus/originals/23148"
+		]
+	},
+	"bus.originals.23245": {
+		"sounds": [
+			"bus/originals/23245"
+		]
+	},
+	"bus.originals.23263": {
+		"sounds": [
+			"bus/originals/23263"
+		]
+	},
+	"bus.originals.23346": {
+		"sounds": [
+			"bus/originals/23346"
+		]
+	},
+	"bus.originals.23459": {
+		"sounds": [
+			"bus/originals/23459"
+		]
+	},
+	"bus.originals.23462": {
+		"sounds": [
+			"bus/originals/23462"
+		]
+	},
+	"bus.originals.23463": {
+		"sounds": [
+			"bus/originals/23463"
+		]
+	},
+	"bus.originals.23545": {
+		"sounds": [
+			"bus/originals/23545"
+		]
+	},
+	"bus.originals.23852": {
+		"sounds": [
+			"bus/originals/23852"
+		]
+	},
+	"bus.originals.23854": {
+		"sounds": [
+			"bus/originals/23854"
+		]
+	},
+	"bus.originals.24262": {
+		"sounds": [
+			"bus/originals/24262"
+		]
+	},
+	"bus.originals.24266": {
+		"sounds": [
+			"bus/originals/24266"
+		]
+	},
+	"bus.originals.24565": {
+		"sounds": [
+			"bus/originals/24565"
+		]
+	},
+	"bus.originals.24566": {
+		"sounds": [
+			"bus/originals/24566"
+		]
+	},
+	"bus.originals.24870": {
+		"sounds": [
+			"bus/originals/24870"
+		]
+	},
+	"bus.originals.25076": {
+		"sounds": [
+			"bus/originals/25076"
+		]
+	},
+	"bus.originals.25461": {
+		"sounds": [
+			"bus/originals/25461"
+		]
+	},
+	"bus.originals.27262": {
+		"sounds": [
+			"bus/originals/27262"
+		]
+	},
+	"bus.originals.27264": {
+		"sounds": [
+			"bus/originals/27264"
+		]
+	},
+	"bus.originals.31663": {
+		"sounds": [
+			"bus/originals/31663"
+		]
+	},
+	"bus.originals.31760": {
+		"sounds": [
+			"bus/originals/31760"
+		]
+	},
+	"bus.originals.31860": {
+		"sounds": [
+			"bus/originals/31860"
+		]
+	},
+	"bus.originals.32554": {
+		"sounds": [
+			"bus/originals/32554"
+		]
+	},
+	"bus.originals.32654": {
+		"sounds": [
+			"bus/originals/32654"
+		]
+	},
+	"bus.originals.32658": {
+		"sounds": [
+			"bus/originals/32658"
+		]
+	},
+	"bus.originals.32944": {
+		"sounds": [
+			"bus/originals/32944"
+		]
+	},
+	"bus.originals.32945": {
+		"sounds": [
+			"bus/originals/32945"
+		]
+	},
+	"bus.originals.32947": {
+		"sounds": [
+			"bus/originals/32947"
+		]
+	},
+	"bus.originals.33044": {
+		"sounds": [
+			"bus/originals/33044"
+		]
+	},
+	"bus.originals.33045": {
+		"sounds": [
+			"bus/originals/33045"
+		]
+	},
+	"bus.originals.33062": {
+		"sounds": [
+			"bus/originals/33062"
+		]
+	},
+	"bus.originals.33144": {
+		"sounds": [
+			"bus/originals/33144"
+		]
+	},
+	"bus.originals.33244": {
+		"sounds": [
+			"bus/originals/33244"
+		]
+	},
+	"bus.originals.33246": {
+		"sounds": [
+			"bus/originals/33246"
+		]
+	},
+	"bus.originals.33264": {
+		"sounds": [
+			"bus/originals/33264"
+		]
+	},
+	"bus.originals.33344": {
+		"sounds": [
+			"bus/originals/33344"
+		]
+	},
+	"bus.originals.33346": {
+		"sounds": [
+			"bus/originals/33346"
+		]
+	},
+	"bus.originals.33446": {
+		"sounds": [
+			"bus/originals/33446"
+		]
+	},
+	"bus.originals.33464": {
+		"sounds": [
+			"bus/originals/33464"
+		]
+	},
+	"bus.originals.33544": {
+		"sounds": [
+			"bus/originals/33544"
+		]
+	},
+	"bus.originals.33556": {
+		"sounds": [
+			"bus/originals/33556"
+		]
+	},
+	"bus.originals.33664": {
+		"sounds": [
+			"bus/originals/33664"
+		]
+	},
+	"bus.originals.33744": {
+		"sounds": [
+			"bus/originals/33744"
+		]
+	},
+	"bus.originals.33844": {
+		"sounds": [
+			"bus/originals/33844"
+		]
+	},
+	"bus.originals.34044": {
+		"sounds": [
+			"bus/originals/34044"
+		]
+	},
+	"bus.originals.34345": {
+		"sounds": [
+			"bus/originals/34345"
+		]
+	},
+	"bus.originals.34364": {
+		"sounds": [
+			"bus/originals/34364"
+		]
+	},
+	"bus.originals.34667": {
+		"sounds": [
+			"bus/originals/34667"
+		]
+	},
+	"bus.originals.34761": {
+		"sounds": [
+			"bus/originals/34761"
+		]
+	},
+	"bus.originals.34861": {
+		"sounds": [
+			"bus/originals/34861"
+		]
+	},
+	"bus.originals.34874": {
+		"sounds": [
+			"bus/originals/34874"
+		]
+	},
+	"bus.originals.34975": {
+		"sounds": [
+			"bus/originals/34975"
+		]
+	},
+	"bus.originals.37266": {
+		"sounds": [
+			"bus/originals/37266"
+		]
+	},
+	"bus.originals.41760": {
+		"sounds": [
+			"bus/originals/41760"
+		]
+	},
+	"bus.originals.41860": {
+		"sounds": [
+			"bus/originals/41860"
+		]
+	},
+	"bus.originals.42154": {
+		"sounds": [
+			"bus/originals/42154"
+		]
+	},
+	"bus.originals.42354": {
+		"sounds": [
+			"bus/originals/42354"
+		]
+	},
+	"bus.originals.42654": {
+		"sounds": [
+			"bus/originals/42654"
+		]
+	},
+	"bus.originals.42658": {
+		"sounds": [
+			"bus/originals/42658"
+		]
+	},
+	"bus.originals.42944": {
+		"sounds": [
+			"bus/originals/42944"
+		]
+	},
+	"bus.originals.42945": {
+		"sounds": [
+			"bus/originals/42945"
+		]
+	},
+	"bus.originals.42947": {
+		"sounds": [
+			"bus/originals/42947"
+		]
+	},
+	"bus.originals.43045": {
+		"sounds": [
+			"bus/originals/43045"
+		]
+	},
+	"bus.originals.43062": {
+		"sounds": [
+			"bus/originals/43062"
+		]
+	},
+	"bus.originals.43144": {
+		"sounds": [
+			"bus/originals/43144"
+		]
+	},
+	"bus.originals.43244": {
+		"sounds": [
+			"bus/originals/43244"
+		]
+	},
+	"bus.originals.43246": {
+		"sounds": [
+			"bus/originals/43246"
+		]
+	},
+	"bus.originals.43264": {
+		"sounds": [
+			"bus/originals/43264"
+		]
+	},
+	"bus.originals.43344": {
+		"sounds": [
+			"bus/originals/43344"
+		]
+	},
+	"bus.originals.43346": {
+		"sounds": [
+			"bus/originals/43346"
+		]
+	},
+	"bus.originals.43446": {
+		"sounds": [
+			"bus/originals/43446"
+		]
+	},
+	"bus.originals.43449": {
+		"sounds": [
+			"bus/originals/43449"
+		]
+	},
+	"bus.originals.43464": {
+		"sounds": [
+			"bus/originals/43464"
+		]
+	},
+	"bus.originals.43544": {
+		"sounds": [
+			"bus/originals/43544"
+		]
+	},
+	"bus.originals.43556": {
+		"sounds": [
+			"bus/originals/43556"
+		]
+	},
+	"bus.originals.43664": {
+		"sounds": [
+			"bus/originals/43664"
+		]
+	},
+	"bus.originals.43844": {
+		"sounds": [
+			"bus/originals/43844"
+		]
+	},
+	"bus.originals.44044": {
+		"sounds": [
+			"bus/originals/44044"
+		]
+	},
+	"bus.originals.44345": {
+		"sounds": [
+			"bus/originals/44345"
+		]
+	},
+	"bus.originals.44364": {
+		"sounds": [
+			"bus/originals/44364"
+		]
+	},
+	"bus.originals.44661": {
+		"sounds": [
+			"bus/originals/44661"
+		]
+	},
+	"bus.originals.44765": {
+		"sounds": [
+			"bus/originals/44765"
+		]
+	},
+	"bus.originals.45075": {
+		"sounds": [
+			"bus/originals/45075"
+		]
+	},
+	"bus.originals.51958": {
+		"sounds": [
+			"bus/originals/51958"
+		]
+	},
+	"bus.originals.53649": {
+		"sounds": [
+			"bus/originals/53649"
+		]
+	},
+	"bus.originals.53750": {
+		"sounds": [
+			"bus/originals/53750"
+		]
+	},
+	"bus.originals.62850": {
+		"sounds": [
+			"bus/originals/62850"
+		]
+	},
+	"bus.originals.72554": {
+		"sounds": [
+			"bus/originals/72554"
+		]
+	},
+	"bus.originals.75079": {
+		"sounds": [
+			"bus/originals/75079"
+		]
+	},
+	"bus.originals.81958": {
+		"sounds": [
+			"bus/originals/81958"
+		]
+	},
+	"bus.originals.83649": {
+		"sounds": [
+			"bus/originals/83649"
+		]
+	},
+	"bus.originals.83750": {
+		"sounds": [
+			"bus/originals/83750"
+		]
+	},
+	"bus.originals.84873": {
+		"sounds": [
+			"bus/originals/84873"
+		]
+	},
+	"bus.originals.91663": {
+		"sounds": [
+			"bus/originals/91663"
+		]
+	},
+	"bus.originals.92355": {
+		"sounds": [
+			"bus/originals/92355"
+		]
+	},
+	"bus.originals.92744": {
+		"sounds": [
+			"bus/originals/92744"
+		]
+	},
+	"bus.originals.93165": {
+		"sounds": [
+			"bus/originals/93165"
+		]
+	},
+	"bus.originals.93248": {
+		"sounds": [
+			"bus/originals/93248"
+		]
+	},
+	"bus.originals.93346": {
+		"sounds": [
+			"bus/originals/93346"
+		]
+	},
+	"bus.originals.94269": {
+		"sounds": [
+			"bus/originals/94269"
+		]
+	},
+	"bus.originals.94344": {
+		"sounds": [
+			"bus/originals/94344"
+		]
+	},
+	"bus.originals.94651": {
+		"sounds": [
+			"bus/originals/94651"
+		]
+	},
+	"bus.originals.94661": {
+		"sounds": [
+			"bus/originals/94661"
+		]
+	},
+	"bus.originals.95381": {
+		"sounds": [
+			"bus/originals/95381"
+		]
+	},
+	"bus.originals.96990": {
+		"sounds": [
+			"bus/originals/96990"
+		]
+	},
+	"bus.originals.97266": {
+		"sounds": [
+			"bus/originals/97266"
 		]
 	},
 	"cablecar.arr_mountain": {

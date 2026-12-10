@@ -43,6 +43,22 @@ def match_format(audio: np.ndarray, source_rate: int, target_rate: int,
     return convert_channels(audio, target_channels)
 
 
+def trim_silence(audio: np.ndarray, sample_rate: int) -> np.ndarray:
+    """Trim quiet outer padding while retaining a short safety margin."""
+    window = max(1, int(sample_rate * 0.01))
+    levels = np.array([
+        np.sqrt(np.mean(audio[start:start + window] ** 2))
+        for start in range(0, len(audio), window)
+    ])
+    active = np.flatnonzero(levels > 10 ** (-50 / 20))
+    if not len(active):
+        return audio[:0]
+    margin = int(sample_rate * 0.03)
+    start = max(0, int(active[0]) * window - margin)
+    end = min(len(audio), (int(active[-1]) + 1) * window + margin)
+    return audio[start:end]
+
+
 def main() -> None:
     clips = sorted(BASE.glob("*.ogg"), key=lambda p: (not p.stem.isdigit(),
                                                        int(p.stem) if p.stem.isdigit() else p.stem))
@@ -66,6 +82,7 @@ def main() -> None:
         stage = Path(tmp)
         for original in originals:
             body, rate = sf.read(original, dtype="float32", always_2d=True)
+            body = trim_silence(body, rate)
             parts = []
             for prefix in (PREFIXES[0],):
                 audio, prefix_rate = sf.read(prefix, dtype="float32", always_2d=True)
@@ -73,6 +90,7 @@ def main() -> None:
             combined = np.concatenate((*parts, body), axis=0)
             final_audio, final_rate = sf.read(PREFIXES[1], dtype="float32", always_2d=True)
             final_audio = match_format(final_audio, final_rate, rate, body.shape[1])
+            final_audio = trim_silence(final_audio, rate)
             combined = np.concatenate((combined, final_audio), axis=0)
             output = stage / original.name
             sf.write(output, combined, rate, format="OGG", subtype="VORBIS")
