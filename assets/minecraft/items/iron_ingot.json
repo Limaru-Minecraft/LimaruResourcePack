@@ -2153,7 +2153,7 @@
                 "threshold": 1389,
                 "model": {
                     "type": "model",
-                    "model": "item/trainmodel/entetsu/util/coupler/knuckle_h"
+                    "model": "item/trainmodel/entetsu/util/coupler/knuckle-h"
                 }
             },
             {
