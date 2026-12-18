@@ -2153,7 +2153,7 @@
                 "threshold": 1389,
                 "model": {
                     "type": "model",
-                    "model": "item/trainmodel/entetsu/util/ets_coupler"
+                    "model": "item/trainmodel/entetsu/util/coupler/knuckle-h"
                 }
             },
             {
@@ -4331,6 +4331,35 @@
                 "model": {
                     "type": "model",
                     "model": "item/trainmodel/lipan/lili_utility/couplers/scharfenberg_side"
+                }
+            },
+
+            {
+                "threshold": 99100,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/entetsu/util/coupler/knuckle-e"
+                }
+            },
+            {
+                "threshold": 99101,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/entetsu/util/coupler/knuckle-h"
+                }
+            },
+            {
+                "threshold": 99102,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/entetsu/util/coupler/knuckle-f"
+                }
+            },
+            {
+                "threshold": 99103,
+                "model": {
+                    "type": "model",
+                    "model": "item/trainmodel/lipan/lili_utility/couplers/knuckle-se"
                 }
             },
             {
