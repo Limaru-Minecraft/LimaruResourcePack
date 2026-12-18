@@ -4110,6 +4110,48 @@
                 }
             },
             {
+                "threshold": 9412,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/94e/94e_12"
+                }
+            },
+            {
+                "threshold": 9413,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/94e/94e_13"
+                }
+            },
+            {
+                "threshold": 9414,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/94e/94e_14"
+                }
+            },
+            {
+                "threshold": 9415,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/94e/94e_15"
+                }
+            },
+            {
+                "threshold": 9416,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/94e/94e_16"
+                }
+            },
+            {
+                "threshold": 9417,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/94e/94e_17"
+                }
+            },
+            {
                 "threshold": 9490,
                 "model": {
                     "type": "model",

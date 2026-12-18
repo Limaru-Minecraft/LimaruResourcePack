@@ -3,8 +3,8 @@
 Requires soundfile, numpy, and scipy. Run from any directory with:
     python combine_bus_sounds.py
 
-Original numbered clips are copied to ./originals on the first run, so later
-runs always use the untouched source audio and never append onto prior output.
+All source audio is read from ./originals, so rerunning never appends onto
+prior output. The numbered outputs are written beside this script.
 """
 
 from pathlib import Path
@@ -17,8 +17,8 @@ from scipy.signal import resample_poly
 
 
 BASE = Path(__file__).resolve().parent
-BACKUP = BASE / "originals"
-PREFIXES = (BASE / "ding.ogg", BASE / "ktb" / "mts.ogg")
+SOURCES = BASE / "originals"
+PREFIXES = (SOURCES / "ding.ogg", SOURCES / "mts.ogg")
 
 
 def convert_channels(audio: np.ndarray, channels: int) -> np.ndarray:
@@ -60,27 +60,17 @@ def trim_silence(audio: np.ndarray, sample_rate: int) -> np.ndarray:
 
 
 def main() -> None:
-    clips = sorted(BASE.glob("*.ogg"), key=lambda p: (not p.stem.isdigit(),
-                                                       int(p.stem) if p.stem.isdigit() else p.stem))
-    clips = [p for p in clips if p.stem.isdigit()]
+    clips = sorted((p for p in SOURCES.glob("*.ogg") if p.stem.isdigit()),
+                   key=lambda p: int(p.stem))
     if not clips:
         raise SystemExit(f"No numbered .ogg clips found in {BASE}")
     for prefix in PREFIXES:
         if not prefix.is_file():
             raise SystemExit(f"Missing required audio: {prefix}")
 
-    BACKUP.mkdir(exist_ok=True)
-    for clip in clips:
-        saved = BACKUP / clip.name
-        if not saved.exists():
-            shutil.copy2(clip, saved)
-    originals = [BACKUP / clip.name for clip in clips]
-    if any(not p.is_file() for p in originals):
-        raise SystemExit("Original backup set is incomplete; refusing to overwrite outputs.")
-
     with tempfile.TemporaryDirectory(prefix="bus-audio-") as tmp:
         stage = Path(tmp)
-        for original in originals:
+        for original in clips:
             body, rate = sf.read(original, dtype="float32", always_2d=True)
             body = trim_silence(body, rate)
             parts = []
@@ -103,7 +93,7 @@ def main() -> None:
 
     print(f"Created {len(clips)} clips in {BASE}")
     print("Order: ding.ogg -> numbered clip -> ktb/mts.ogg")
-    print(f"Untouched numbered source clips: {BACKUP}")
+    print(f"Source audio: {SOURCES}")
 
 
 if __name__ == "__main__":
