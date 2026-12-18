@@ -164,6 +164,16 @@
 			"bus/14565"
 		]
 	},
+	"bus.14759": {
+		"sounds": [
+			"bus/14759"
+		]
+	},
+	"bus.14760": {
+		"sounds": [
+			"bus/14760"
+		]
+	},
 	"bus.14768": {
 		"sounds": [
 			"bus/14768"
@@ -322,6 +332,16 @@
 	"bus.24566": {
 		"sounds": [
 			"bus/24566"
+		]
+	},
+	"bus.24759": {
+		"sounds": [
+			"bus/24759"
+		]
+	},
+	"bus.24760": {
+		"sounds": [
+			"bus/24760"
 		]
 	},
 	"bus.24870": {
@@ -652,11 +672,6 @@
 	"bus.44364": {
 		"sounds": [
 			"bus/44364"
-		]
-	},
-	"bus.44661": {
-		"sounds": [
-			"bus/44661"
 		]
 	},
 	"bus.44765": {
@@ -1029,6 +1044,16 @@
 			"bus/originals/14565"
 		]
 	},
+	"bus.originals.14759": {
+		"sounds": [
+			"bus/originals/14759"
+		]
+	},
+	"bus.originals.14760": {
+		"sounds": [
+			"bus/originals/14760"
+		]
+	},
 	"bus.originals.14768": {
 		"sounds": [
 			"bus/originals/14768"
@@ -1187,6 +1212,16 @@
 	"bus.originals.24566": {
 		"sounds": [
 			"bus/originals/24566"
+		]
+	},
+	"bus.originals.24759": {
+		"sounds": [
+			"bus/originals/24759"
+		]
+	},
+	"bus.originals.24760": {
+		"sounds": [
+			"bus/originals/24760"
 		]
 	},
 	"bus.originals.24870": {
@@ -1519,11 +1554,6 @@
 			"bus/originals/44364"
 		]
 	},
-	"bus.originals.44661": {
-		"sounds": [
-			"bus/originals/44661"
-		]
-	},
 	"bus.originals.44765": {
 		"sounds": [
 			"bus/originals/44765"
@@ -1647,6 +1677,16 @@
 	"bus.originals.97266": {
 		"sounds": [
 			"bus/originals/97266"
+		]
+	},
+	"bus.originals.ding": {
+		"sounds": [
+			"bus/originals/ding"
+		]
+	},
+	"bus.originals.mts": {
+		"sounds": [
+			"bus/originals/mts"
 		]
 	},
 	"cablecar.arr_mountain": {
