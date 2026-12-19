@@ -2759,6 +2759,34 @@
                 }
             },
             {
+                "threshold": 1801,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/18/18_01"
+                }
+            },
+            {
+                "threshold": 1890,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/18/18_ext"
+                }
+            },
+            {
+                "threshold": 1899,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/18/18_ext_01"
+                }
+            },
+            {
+                "threshold": 1898,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/18/18_ext_02"
+                }
+            },
+            {
                 "threshold": 4101,
                 "model": {
                     "type": "model",
@@ -4333,7 +4361,6 @@
                     "model": "item/trainmodel/lipan/lili_utility/couplers/scharfenberg_side"
                 }
             },
-
             {
                 "threshold": 99100,
                 "model": {
