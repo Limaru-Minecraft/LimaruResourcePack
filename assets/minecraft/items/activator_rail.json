@@ -15,6 +15,13 @@
                 }
             },
             {
+                "when": "no_block",
+                "model": {
+                    "type": "model",
+                    "model": "block/activator_rail_no_block"
+                }
+            },
+            {
                 "when": "bricks",
                 "model": {
                     "type": "model",
