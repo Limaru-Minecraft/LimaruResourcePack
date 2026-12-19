@@ -2766,6 +2766,13 @@
                 }
             },
             {
+                "threshold": 3191,
+                "model": {
+                    "type": "model",
+                    "model": "item/busmodel/kt-bus/hybus/disp/31e/illo"
+                }
+            },
+            {
                 "threshold": 1801,
                 "model": {
                     "type": "model",
