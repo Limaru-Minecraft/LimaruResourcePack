@@ -1,0 +1,105 @@
+name: Deploy Resource Pack to GitHub Pages
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package resource pack
+        run: |
+          mkdir -p dist
+
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, ZIP_DEFLATED
+
+          root = Path.cwd()
+          archive = root / "dist" / "LimaruResourcePack.zip"
+
+          # Ensure pack.mcmeta exists at repository root
+          if not (root / "pack.mcmeta").is_file():
+              raise SystemExit("ERROR: pack.mcmeta not found at repository root!")
+
+          excluded = {".git", ".github", "dist"}
+
+          with ZipFile(archive, "w", ZIP_DEFLATED) as z:
+              for path in root.rglob("*"):
+                  relative = path.relative_to(root)
+
+                  # Exclude Git metadata, workflow files and build output
+                  if any(part in excluded for part in relative.parts):
+                      continue
+
+                  # Exclude macOS metadata files
+                  if path.name == ".DS_Store":
+                      continue
+
+                  # Store files using paths relative to repository root
+                  if path.is_file():
+                      z.write(path, relative.as_posix())
+
+          print(f"Created: {archive}")
+          print(f"Size: {archive.stat().st_size} bytes")
+          PY
+
+          # Generate Minecraft resource pack SHA-1
+          sha1sum dist/LimaruResourcePack.zip | awk '{print $1}' > dist/sha1.txt
+
+          echo "SHA-1: $(cat dist/sha1.txt)"
+
+      - name: Verify ZIP contents
+        run: |
+          python3 - <<'PY'
+          from zipfile import ZipFile
+
+          with ZipFile("dist/LimaruResourcePack.zip") as z:
+              files = z.namelist()
+
+              # Ensure pack.mcmeta is directly at ZIP root
+              if "pack.mcmeta" not in files:
+                  raise SystemExit("ERROR: pack.mcmeta is not at ZIP root!")
+
+              # Ensure .github is completely excluded
+              if any(
+                  ".github" in name.split("/")
+                  for name in files
+              ):
+                  raise SystemExit("ERROR: .github found in ZIP!")
+
+              print("ZIP structure verified successfully!")
+              print(f"Total files: {len(files)}")
+              print("\nFirst 20 entries:")
+              for name in files[:20]:
+                  print(name)
+          PY
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
